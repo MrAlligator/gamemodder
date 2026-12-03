@@ -1,0 +1,15 @@
+# OS / System files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.bak
+
+# ReShade runtime logs
+ReShade.log
+d3d9.dll
+dxgi.dll
