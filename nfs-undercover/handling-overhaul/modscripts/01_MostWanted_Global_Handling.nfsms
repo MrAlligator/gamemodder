@@ -1,0 +1,31 @@
+# ============================================================================
+# NFS Undercover — Global Handling Overhaul (Most Wanted Style)
+# Format: NFS-VltEd ModScript (.nfsms)
+#
+# Goal:
+#   Replaces the stiff "on-rails" vanilla feel with sharper turn-in,
+#   more natural weight transfer, and responsive Most Wanted-style grip.
+#
+# Target:
+#   Global base nodes (tires/default & chassis/default) in ATTRIBUTES.BIN
+#
+# IMPORTANT:
+#   Always back up your GLOBAL folder (run scripts\backup-global.ps1)
+#   before importing this script in NFS-VltEd!
+# ============================================================================
+
+game UC
+ui_text Applying Most Wanted Style Global Handling...
+
+# --- Tire Grip & Steering Response (tires/default) ---
+# Slightly lower static grip at the rear for natural cornering rotation,
+# paired with sharper steering response.
+update_field tires default STEERING 1.15
+update_field tires default STATIC_GRIP[0] 1.55
+update_field tires default STATIC_GRIP[1] 1.48
+update_field tires default DYNAMIC_GRIP[0] 1.42
+update_field tires default DYNAMIC_GRIP[1] 1.36
+
+# --- Aerodynamic Balance (chassis/default) ---
+# Shifts aero center of gravity slightly forward for crisper high-speed turn-in.
+update_field chassis default AERO_CG 48.0

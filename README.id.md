@@ -13,6 +13,7 @@ Koleksi mod game ringan dan *open-source*, *custom shader*, serta preset yang di
 | Mod | Kategori | Deskripsi | Panduan |
 | :--- | :--- | :--- | :--- |
 | **[Visual Fix & Paket ReShade](nfs-undercover/visual-fix/)** | Grafik / Shader | *Custom shader* HLSL 2 bahasa (`NFSUC_DeYellow.fx`), 4 preset ReShade, serta simulator browser offline untuk mengurangi filter kuning-oranye bawaan dan meredam *bloom* silau. | [EN](nfs-undercover/visual-fix/README.md) · [ID](nfs-undercover/visual-fix/README.id.md) |
+| **[Handling Overhaul (Gaya MW)](nfs-undercover/handling-overhaul/)** | Gameplay / Fisika | Skrip NFS-VltEd (`.nfsms`) global + skrip backup `GLOBAL` untuk rasa setir lebih lincah ala NFS Most Wanted. | [EN](nfs-undercover/handling-overhaul/README.md) · [ID](nfs-undercover/handling-overhaul/README.id.md) |
 
 ---
 
